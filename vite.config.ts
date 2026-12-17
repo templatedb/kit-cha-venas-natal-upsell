@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/kit-cha-venas-natal-upsell/',
     plugins: [
       react(),
       tailwindcss(),
