@@ -1,0 +1,6 @@
+{
+  "name": "Kit Chávenas de Natal - Upsell Upgrade Portugal",
+  "description": "Página de upgrade pós-compra para o Plano Completo do Kit Chávenas de Natal em Portugal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
