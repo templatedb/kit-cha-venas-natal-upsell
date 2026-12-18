@@ -235,7 +235,7 @@ function PrimaryCheckoutButton({ className = "" }: { className?: string }) {
       href={CHECKOUT_URL}
       className={`inline-flex min-h-[54px] w-full items-center justify-center rounded-xl bg-[#F0B92D] px-6 py-4 text-center text-base font-bold leading-snug text-[#0B2A1D] shadow-md shadow-[#0B2A1D]/15 transition-all duration-150 hover:bg-[#F5C74B] active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B2A1D] sm:text-lg ${className}`}
     >
-      Sim, quero o Plano Completo por 11,08 €
+      Sim, quero o Plano Completo por 9,00 €
     </a>
   );
 }
@@ -356,7 +356,7 @@ export default function App() {
                       Valor do upgrade agora
                     </p>
                     <p className="mt-0.5 text-4xl font-bold tabular-nums tracking-tight text-[#0B2A1D] sm:text-5xl">
-                      11,08 €
+                      9,00 €
                     </p>
                   </div>
                   <div className="text-left sm:text-right">
@@ -367,7 +367,7 @@ export default function App() {
                       </span>
                     </p>
                     <p className="mt-0.5 text-xs font-semibold text-[#18603E]">
-                      Pagas apenas a diferença
+                      Básico + upgrade: 16,99 € no total
                     </p>
                   </div>
                 </div>
@@ -377,9 +377,9 @@ export default function App() {
                 </p>
 
                 <p className="mt-3 border-t border-[#E3DAC5] pt-3 text-sm leading-relaxed text-[#384C40]">
-                  Comprar o Plano Completo outra vez custaria 17,99 €. Aqui, por
-                  já teres comprado o Plano Básico, pagas só a diferença de{" "}
-                  <strong className="tabular-nums text-[#0B2A1D]">11,08 €</strong>.
+                  Comprar o Plano Completo à parte custaria 17,99 €. Aqui, por
+                  já teres pago 7,99 € pelo Plano Básico, fazes o upgrade por{" "}
+                  <strong className="tabular-nums text-[#0B2A1D]">9,00 €</strong>. No total, são 16,99 € — 1,00 € abaixo dos 17,99 € do Plano Completo.
                 </p>
               </div>
             </div>
@@ -500,8 +500,8 @@ export default function App() {
             <p className="mt-3 text-base leading-relaxed text-[#D7E4DD]">
               Em vez de pagares 17,99 € numa nova compra, desbloqueias todo o
               Plano Completo por apenas{" "}
-              <strong className="tabular-nums text-[#F4C857]">11,08 €</strong>{" "}
-              (taxa de serviço e IVA já incluídos no total).
+              <strong className="tabular-nums text-[#F4C857]">9,00 €</strong>{" "}
+              (Básico 7,99 € + upgrade 9,00 € = 16,99 € no total, 1,00 € abaixo dos 17,99 €; taxa de serviço e IVA já incluídos no total).
             </p>
 
             {/* Repetição clara dos avisos obrigatórios junto à decisão final */}
@@ -547,7 +547,7 @@ export default function App() {
           href={CHECKOUT_URL}
           className="flex min-h-[48px] w-full items-center justify-center rounded-xl bg-[#F0B92D] px-4 py-2.5 text-center text-sm font-bold leading-tight text-[#0B2A1D] shadow-sm active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B2A1D]"
         >
-          Sim, quero o Plano Completo por 11,08 €
+          Sim, quero o Plano Completo por 9,00 €
         </a>
       </div>
     </div>
